@@ -39,3 +39,8 @@ h1 {
     background-size: 20px 20px;
     background-color: #782345;
 }
+
+.box img {
+    max-width: 100%;
+    height: auto;
+}
